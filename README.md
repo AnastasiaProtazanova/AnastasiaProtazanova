@@ -4,7 +4,7 @@
 
 Санкт-Петербург · Готова к работе в офисе, гибридно или удалённо
 
-[✉️ Email](mailto:anastasiya_ptota@mail.ru) · [💬 Telegram](https://t.me/nastich69)
+[✉️ Email](mailto:anastasiya_prota@mail.ru) · [💬 Telegram](https://t.me/nastich69)
 
 Открыта к совмещению/стажировке на старте, готова к полному переходу.
 
@@ -163,7 +163,7 @@ AnastasiaProtazanova/<br/>
 
 - **GitHub:** [AnastasiaProtazanova](https://github.com/AnastasiaProtazanova)
 - **Telegram:** [nastich69](https://t.me/nastich69)
-- **Email:** [anastasiya_ptota@mail.ru](mailto:anastasiya_ptota@mail.ru)
+- **Email:** [anastasiya_prota@mail.ru](mailto:anastasiya_prota@mail.ru)
 
 
 
